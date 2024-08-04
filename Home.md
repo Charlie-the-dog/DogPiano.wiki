@@ -7,12 +7,13 @@ Bullet points are not meant to be in any particular order.
 ## V0.0
 
 * Automatically launch dog treat using PWM to control the launch
-* Power mechanism thru a 9V battery
+* Power mechanism thru a 12VDC barrel jack wall connector
 * Create simple mobile app to interface with mechanism
 * Control when to launch treat via Bluetooth connection to app
 * Design and use custom PCB
 * With custom PCB, change motors to be controlled thru I2C instead of direct pin outs
 * Allow customization of launch power in app
+* Out of treat detection
 
 ## V1.0
 
@@ -25,6 +26,8 @@ Bullet points are not meant to be in any particular order.
 * App may still support previous functionality from V0.0
 * If button is not pressed within the certain time period, a sad tune will play to denote treat opportunity has been missed
 * A success sound will be played when treat opportunity has been met, before launching treat
+* Count treats and track calories
+* Update PCB with SMD component, shrink to allow packaging in enclosure
 
 ## V1.1
 
@@ -55,7 +58,7 @@ Bullet points are not meant to be in any particular order.
   * Depending on false positive rate, could simply play the sound without actually reducing the opportunities until model has been improved
   * model can be turned off in UI app
 * if a button has lost communication for some reason, it will be disregarded in future opportunities and an error will be communicated thru the UI/log in the app
-
+* 3D printed enclosure(s)
 
 
 
